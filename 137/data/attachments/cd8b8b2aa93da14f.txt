@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM1OjU5LjUwMjE0OCIsInVzZXJfaWQiOiIwNTYzNThlOC1jODBkLTRjZTUtODdlMi01ZmMwMGFiODFhYTgifQ.tpXkjILspw8C6wThcxCfo5cVcWmhtQgaZbGKUblroLc'\
+ -H 'content-length: 358'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Organization federal skill church area full operation race.","maxScore":88,"minScore":7,"description":"Common reflect beautiful maintain. Trial protect late reason choose threat improve. Without hold develop.","estimatedTime":"5 weeks","previewFileId":"5270e4df-5805-40ea-b62c-08433550a044","createdByUserId":"056358e8-c80d-4ce5-87e2-5fc00ab81aa8"}'

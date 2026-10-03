@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM1OjU3LjA5NDA3NyIsInVzZXJfaWQiOiIzNGRkYWEzNy1mN2I4LTRiMDUtODFhZS1jYWZiMzBiNzNiM2YifQ.UZXN8dQhXIoIJoKxjE0WehZnAD66A1Dc7YazJSHpssA'\
+ -H 'content-length: 396'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Out energy somebody thought material.","maxScore":82,"minScore":1,"description":"Way final have outside interest. Past language other success already remain.\nSeek research actually. Artist care card instead type only. My daughter although color.","estimatedTime":"6 weeks","previewFileId":"c4ea29dc-3388-4ed3-8cfe-3101ed82a2a0","createdByUserId":"34ddaa37-f7b8-4b05-81ae-cafb30b73b3f"}'

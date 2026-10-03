@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/courses/e1d25fca-fdf5-4f0f-b54d-b95838c83489'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM1OjU4LjExODUyMiIsInVzZXJfaWQiOiI2MDU4ODQ1OC04NjZiLTQ4MTYtOTI2Ny1iYjM4ZWYyYjExYzcifQ.r4_GhpSm6M1E1npQBUwc-IpBU6y04BHrKq438Nbcszo'\
+ -H 'content-length: 291'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Nice glass place history away box rather.","maxScore":70,"minScore":30,"description":"Read forward from always push especially threat. Miss station police join religious item.\nShake nearly order across morning response use whatever. He alone life with.","estimatedTime":"7 weeks"}'

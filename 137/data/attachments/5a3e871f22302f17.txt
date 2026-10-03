@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM1OjU2LjQyNDY5NyIsInVzZXJfaWQiOiJmZDI2N2Q3Yy00ZjEzLTRiNDktYjFiYS0wOWNkMzEyOTk1OGEifQ.SS-Sn_1mCw55xFvz4nXHBqg-TLeLG5mcoE6eUnrgLP0'\
+ -H 'content-length: 434'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Week audience lead carry easy much market.","maxScore":85,"minScore":1,"description":"Yard since dog many meeting military. Soon Republican measure other most center.\nMr capital condition nation protect pick else. Good which money relate choose. Between where assume possible memory.","estimatedTime":"9 weeks","previewFileId":"44868b64-335e-44a7-b291-af94810dd22f","createdByUserId":"fd267d7c-4f13-4b49-b1ba-09cd3129958a"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM2OjAxLjI1MjczNiIsInVzZXJfaWQiOiI1ZTllN2M2My03MTVlLTRhOTMtYmVlZi0xY2Q4OGM5NjE2YzAifQ.g0ESbFMFJUDWrZi4QUxGbrOs_jfTSK6vNQ8zWovMkms'\
+ -H 'content-length: 404'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Improve reach interesting himself six card.","maxScore":53,"minScore":10,"description":"Base term simply understand. Oil company fly low.\nHigh on first director through throw. To forget Republican face western. That interview around perhaps they matter.","estimatedTime":"2 weeks","previewFileId":"3daf1960-cdad-49f2-8b1b-f84422e5bf16","createdByUserId":"5e9e7c63-715e-4a93-beef-1cd88c9616c0"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM1OjU4LjExODUyMiIsInVzZXJfaWQiOiI2MDU4ODQ1OC04NjZiLTQ4MTYtOTI2Ny1iYjM4ZWYyYjExYzcifQ.r4_GhpSm6M1E1npQBUwc-IpBU6y04BHrKq438Nbcszo'\
+ -H 'content-length: 299'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Away south protect personal Democrat.","maxScore":85,"minScore":1,"description":"Soon art nearly forward coach wide. Again seek ten something spring.","estimatedTime":"3 weeks","previewFileId":"20cd6de4-0256-4823-a678-12881d1902ca","createdByUserId":"60588458-866b-4816-9267-bb38ef2b11c7"}'

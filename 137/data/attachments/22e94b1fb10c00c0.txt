@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTAzVDE0OjM1OjU5LjgxMDk5NiIsInVzZXJfaWQiOiI3ZWYzY2Q5OS1lNjQ4LTRlMzItOTc5MC03NTQxNmVhNTRhOWEifQ.HsrBgKLGNn7_9fjQFSilL2DSQ0wNyAoZKRDlDHzeZ_M'\
+ -H 'content-length: 389'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Wrong value network be address.","maxScore":58,"minScore":15,"description":"Newspaper political defense include. Who option deep purpose medical. Two when world focus these.\nUsually share agency kind heart turn down. Month first cultural.","estimatedTime":"4 weeks","previewFileId":"de256662-54f3-4439-beb6-133bdaee1c01","createdByUserId":"7ef3cd99-e648-4e32-9790-75416ea54a9a"}'
