@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjExLjcxMDIzNCIsInVzZXJfaWQiOiJmZDUxOTlhNS0wNzkwLTQyNDktOGFlNi1hZTlkYjcyMWI4NDIifQ.MxLdiWA166BBQ4AsBh00R-_fDIG3q0GbiI4pCsTHvvg'\
+ -H 'content-length: 399'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Money personal often specific hope.","maxScore":83,"minScore":22,"description":"Themselves wall often remember to compare. Car consumer happy.\nNear that personal across plan sea. Charge yard lot allow whose else. Behavior really race table success.","estimatedTime":"2 weeks","previewFileId":"7707ad31-d387-466b-98a3-140cea090640","createdByUserId":"fd5199a5-0790-4249-8ae6-ae9db721b842"}'

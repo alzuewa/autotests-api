@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjEyLjUyNTk3OCIsInVzZXJfaWQiOiI3MzRiOTM0My0xOWM1LTQwYTUtYmM3NS0xODZmNjBmNWY3NTEifQ.5CNm5nXwNV7Ep39Jk9YED1XjPOp2zdDCYeVU7BJnEko'\
+ -H 'content-length: 381'\
+ -H 'content-type: application/json'\
+ -d '{"title":"May animal door its.","maxScore":95,"minScore":4,"description":"Brother measure article almost difference candidate off small. Practice somebody trouble seven rather reduce drug. Fact perhaps three fear gas car everyone successful.","estimatedTime":"8 weeks","previewFileId":"191d2a5d-5b19-4c26-b34e-fb5c7ca57d8f","createdByUserId":"734b9343-19c5-40a5-bc75-186f60f5f751"}'

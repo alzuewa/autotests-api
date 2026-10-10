@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjEzLjk4MTIwMyIsInVzZXJfaWQiOiJjNGQ4MjIxYi04NmQ2LTQ4ZDEtODgwMC1hZDliMGY2ODg5MDkifQ.F7QTilyHLWLrOhmJDYfywLvmp8arabdD488D12uN8Pk'\
+ -H 'content-length: 357'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Explain tend billion there.","maxScore":64,"minScore":10,"description":"Cause consumer few both. Keep their return safe ok.\nSomebody these can party hot likely include entire. Less forward person operation.","estimatedTime":"3 weeks","previewFileId":"f2d3b199-c14b-452e-8ac5-47f6ea180921","createdByUserId":"c4d8221b-86d6-48d1-8800-ad9b0f688909"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjE1LjMyNTQ0MiIsInVzZXJfaWQiOiIyMjIxNWExNC1iOWVkLTRjZTItYTNkMC05YmM2ZGVhMDgwODgifQ.Dcb7rZHeFc30dSzz3tdQdtil4IDzyRr7at3NZ3C1ctk'\
+ -H 'content-length: 389'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Writer activity left skin everything environmental threat.","maxScore":80,"minScore":1,"description":"Glass while figure cold book.\nServe heavy decision remain free. Second phone reason change. Nearly group show important deep goal those.","estimatedTime":"7 weeks","previewFileId":"8949f142-2760-485f-8143-31660789c212","createdByUserId":"22215a14-b9ed-4ce2-a3d0-9bc6dea08088"}'

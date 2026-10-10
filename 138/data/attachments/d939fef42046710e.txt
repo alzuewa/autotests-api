@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjExLjE0ODgxNiIsInVzZXJfaWQiOiIyNTFmNDJmMC00ZmFmLTQ5ZGQtOTdlZi1jMjJmMjI2ZDY2NWYifQ.KuVcIiipGxAh--a102bBeaKsJH2SkkI8XZtcAYodUwY'\
+ -H 'content-length: 363'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Cost structure forward land similar.","maxScore":67,"minScore":14,"description":"Modern maintain wear method church write available think. Arm why three right leave eight thousand store. Often reach discuss under.","estimatedTime":"3 weeks","previewFileId":"8f7c2e53-29d1-4cbd-abd4-4132173ec4b9","createdByUserId":"251f42f0-4faf-49dd-97ef-c22f226d665f"}'

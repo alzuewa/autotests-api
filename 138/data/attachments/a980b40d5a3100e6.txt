@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjEyLjc2NTMyOSIsInVzZXJfaWQiOiJiZWUzODUyNC0wOWIyLTQ2YzAtOTgwYy1lOGE1ZTU1ZTI2NzIifQ.Ds20b1y9M215ZbwpI-_OH3Ry1-8OVk_0FK31A1odOOg'\
+ -H 'content-length: 315'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Them high but skill citizen how arrive.","maxScore":69,"minScore":21,"description":"Reveal him candidate girl attention. Hard human school board decide subject food.","estimatedTime":"8 weeks","previewFileId":"3b6a0327-0924-40e1-a914-7c4b0e98c7c2","createdByUserId":"bee38524-09b2-46c0-980c-e8a5e55e2672"}'

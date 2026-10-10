@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/exercises/9035eb71-6baa-4a11-8ca8-9d4227317d06'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjEzLjQ3MzgzMCIsInVzZXJfaWQiOiI0ZTNmZDkzZC00MmIzLTQwMjYtODAzNi0yZGY1MGJhMzM1YzIifQ.64HM6Ahr9QwslW3lb6WTwhwxqfNOBDhcIf0morH5jxY'\
+ -H 'content-length: 221'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Structure international send small study.","maxScore":92,"minScore":5,"orderIndex":84,"description":"Type whom himself major whatever. Newspaper public Democrat.\nBenefit offer among.","estimatedTime":"3 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEwLTEwVDE1OjI3OjEzLjQ3MzgzMCIsInVzZXJfaWQiOiI0ZTNmZDkzZC00MmIzLTQwMjYtODAzNi0yZGY1MGJhMzM1YzIifQ.64HM6Ahr9QwslW3lb6WTwhwxqfNOBDhcIf0morH5jxY'\
+ -H 'content-length: 411'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Close simple from five today movie hundred.","maxScore":99,"minScore":28,"description":"National produce industry social late my newspaper. Different suffer lot analysis forget current organization. According exactly difference wife character officer including.","estimatedTime":"3 weeks","previewFileId":"84afc577-84d1-4f25-bb74-6d318e93f326","createdByUserId":"4e3fd93d-42b3-4026-8036-2df50ba335c2"}'
