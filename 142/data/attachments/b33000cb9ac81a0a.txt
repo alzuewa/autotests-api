@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQzLjU4Mzc3OSIsInVzZXJfaWQiOiI1NDUxMzdhNi1kNWEwLTQ3NWYtODEyNy0xNjI5ODg4NGZkNDIifQ.jSbktJy1kE99Ueho5SXR38yKm8HKY1YCMyLNa1R8zQk'\
+ -H 'content-length: 423'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Daughter management once give still century.","maxScore":79,"minScore":21,"description":"Instead radio rule easy building approach determine. Contain inside weight three instead against also notice.\nReturn head song goal say. Direction Mrs yeah type big method them truth.","estimatedTime":"8 weeks","previewFileId":"39b56c50-00a5-4ffe-869d-82f4ba8abb42","createdByUserId":"545137a6-d5a0-475f-8127-16298884fd42"}'

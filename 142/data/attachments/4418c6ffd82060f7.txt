@@ -1,0 +1,20 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals 200
+INFO     COURSES_ASSERTIONS:courses.py:73 Check create course response
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals "Car speech arrive guess wonder."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals "90"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals "3"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals "Increase parent each himself. Their science offer back.
+Later church wrong design however start drive never. Act international Republican expert. Money raise few theory director kid matter skill."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "7 weeks"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "7 weeks"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "preview_file" equals "0d5d8c10-abb6-4239-a857-da72014fb28a"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "created_by_user" equals "fac5a195-a479-4e7e-8d3b-dae13081a3b0"
+INFO     SCHEMA_ASSERTIONS:schema.py:20 Validate JSON schema

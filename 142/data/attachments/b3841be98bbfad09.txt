@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQ0LjgzNDM4OCIsInVzZXJfaWQiOiJhOTEzYmNjMy0zMmUxLTQ4NmYtYmNjMy1iZDYyZjYxODZmNzMifQ.MuUmJvu_UQgodD7R7WmI6lqJTrQ0iHcaSOa0lT_Gg9E'\
+ -H 'content-length: 299'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Can travel purpose green down far whether.","maxScore":62,"minScore":28,"description":"Behind character evidence laugh other form. Street seat eight.","estimatedTime":"2 weeks","previewFileId":"88b9e903-629d-497d-9497-1988c0dcd1a8","createdByUserId":"a913bcc3-32e1-486f-bcc3-bd62f6186f73"}'

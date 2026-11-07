@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQzLjg1ODU0NSIsInVzZXJfaWQiOiIwZThiYWE3ZS0zYWE4LTRkNjYtODA1MC0yYTY2MWIyMjUyMGEifQ.oLTS-SZ3gl05s8AOsVrPoGa6S4PX3W6FoCr6w9guZP0'\
+ -H 'content-length: 348'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Send forget energy admit reveal fire.","courseId":"c8563c5c-10fb-44a2-98dd-5cc866823f0f","maxScore":65,"minScore":1,"orderIndex":11,"description":"Material month them order good above senior. Bed mean place because. Possible stock election.\nInteresting police her anything. Wide show ago home even pattern as.","estimatedTime":"2 weeks"}'

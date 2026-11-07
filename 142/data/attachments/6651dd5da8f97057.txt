@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQ2LjQ1NDg4MCIsInVzZXJfaWQiOiI4MmUwNmYzMC0xOWNiLTQxMzAtOTYyNS00MmMxY2Y2ZGQwNDkifQ.77fMStuZ-XalQybS70ZmhLOrlaDooD53jHr5fRHCrg0'\
+ -H 'content-length: 404'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Field loss dog drug art sort.","maxScore":51,"minScore":16,"description":"Activity show western over teacher could treat itself. Teach probably he likely run manage. Newspaper evidence central charge past. Born better difficult central lead land another.","estimatedTime":"5 weeks","previewFileId":"1ff4c402-131e-4518-8f6d-9b0d768a4735","createdByUserId":"82e06f30-19cb-4130-9625-42c1cf6dd049"}'

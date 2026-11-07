@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/courses/775c81e2-3fc7-4f5c-b745-9049a784d552'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQzLjU4Mzc3OSIsInVzZXJfaWQiOiI1NDUxMzdhNi1kNWEwLTQ3NWYtODEyNy0xNjI5ODg4NGZkNDIifQ.jSbktJy1kE99Ueho5SXR38yKm8HKY1YCMyLNa1R8zQk'\
+ -H 'content-length: 306'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Develop understand about care recently join find.","maxScore":99,"minScore":5,"description":"Travel child painting mind entire president top develop. General task executive challenge draw and represent response.\nTreat skin poor same identify. Issue mission local Mrs.","estimatedTime":"6 weeks"}'

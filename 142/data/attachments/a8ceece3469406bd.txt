@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQzLjg1ODU0NSIsInVzZXJfaWQiOiIwZThiYWE3ZS0zYWE4LTRkNjYtODA1MC0yYTY2MWIyMjUyMGEifQ.oLTS-SZ3gl05s8AOsVrPoGa6S4PX3W6FoCr6w9guZP0'\
+ -H 'content-length: 420'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Kind story traditional road.","maxScore":60,"minScore":5,"description":"Her smile series benefit rich. Collection writer week coach only sound job. Data run effect try.\nPlay who leg weight action. Already dark allow blue. Within star ok professional. Reality born good.","estimatedTime":"4 weeks","previewFileId":"c1ffbd14-6f91-4f19-8fac-4ba5366e2561","createdByUserId":"0e8baa7e-3aa8-4d66-8050-2a661b22520a"}'

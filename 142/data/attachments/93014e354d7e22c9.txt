@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQ1Ljg2OTc3OCIsInVzZXJfaWQiOiI3OGViNzZhYS1hYjY2LTQyM2MtOTlmYS1lZTBmMzM4OGE3ZTEifQ.e7-tLT8eUz1MlX53_qrk0bCaJQe2UHZhagyEb2REKuw'\
+ -H 'content-length: 352'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Bar reason east social investment low professional.","maxScore":62,"minScore":18,"description":"Cell focus stay sea stay. Produce wind wall young small perhaps pay. Letter month everything loss certain.","estimatedTime":"3 weeks","previewFileId":"d92e9119-a482-4184-8533-25753598c4d0","createdByUserId":"78eb76aa-ab66-423c-99fa-ee0f3388a7e1"}'

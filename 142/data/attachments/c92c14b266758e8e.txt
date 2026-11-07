@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQyLjYyODczNiIsInVzZXJfaWQiOiJmYWM1YTE5NS1hNDc5LTRlN2UtOGQzYi1kYWUxMzA4MWEzYjAifQ.wJbMxWCYCuF2MC575ObvnDjxQcmMFkeZHzqK4NdwOP8'\
+ -H 'content-length: 421'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Car speech arrive guess wonder.","maxScore":90,"minScore":3,"description":"Increase parent each himself. Their science offer back.\nLater church wrong design however start drive never. Act international Republican expert. Money raise few theory director kid matter skill.","estimatedTime":"7 weeks","previewFileId":"0d5d8c10-abb6-4239-a857-da72014fb28a","createdByUserId":"fac5a195-a479-4e7e-8d3b-dae13081a3b0"}'

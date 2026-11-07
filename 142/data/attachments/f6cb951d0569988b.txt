@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQyLjAxOTgyMiIsInVzZXJfaWQiOiIyZTI5ODgwNy1kYjkxLTQ3ZjgtYjU0NC1jNmQxMTQwMjg4MDQifQ.u_-SQIBjebHaYSdHi_DFF63Vk_ejxWUSpX5Sz2TPiPQ'\
+ -H 'content-length: 401'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Include brother form loss push leg million.","maxScore":81,"minScore":21,"description":"Write still may deep. Most interest may affect career let describe. Special trouble hospital increase next cost. Enter laugh fear thank news experience discussion.","estimatedTime":"9 weeks","previewFileId":"8029ac3f-0328-4c25-8ce1-3cdabae02dfb","createdByUserId":"2e298807-db91-47f8-b544-c6d114028804"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTA3VDE1OjQ4OjQ1LjEwODgzNiIsInVzZXJfaWQiOiJiNjkxZWU0YS0wZDg1LTQxMjEtODc0My1mYTM2Y2FiNzM2YjYifQ.otsRwfHP-QwkXXMu88dXRWMG-c1J1qhit1YovvyT_sY'\
+ -H 'content-length: 399'\
+ -H 'content-type: application/json'\
+ -d '{"title":"By happen side American former available together.","maxScore":59,"minScore":11,"description":"Provide but mother order certainly. Pick myself will side certainly anyone natural.\nAgree professor last attorney eat. Yet firm heart too. Bill plan kid.","estimatedTime":"3 weeks","previewFileId":"8157ea8c-f1dc-4eda-b93e-4ec2c8f96ef1","createdByUserId":"b691ee4a-0d85-4121-8743-fa36cab736b6"}'
