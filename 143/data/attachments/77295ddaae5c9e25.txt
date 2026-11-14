@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQ0Ljk3NTkzNSIsInVzZXJfaWQiOiJiMGMyMjVkOC1mNjc1LTRiZjQtOTkzZi1hZmVhMzQ2NmJhYTkifQ.9F_CsiEdjxNnKMeBwNiQWKdkg1v0qZiK68AhEPqkykM'\
+ -H 'content-length: 395'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Including capital cause young far four.","maxScore":51,"minScore":25,"description":"See wife skill almost try. Message lot lead cover yet. Decision sport trade Mrs.\nAnswer star security live. Near about stand run recently. General light single.","estimatedTime":"4 weeks","previewFileId":"7c5bd8ce-e08e-47d1-b521-fa2d5eb8f1f5","createdByUserId":"b0c225d8-f675-4bf4-993f-afea3466baa9"}'

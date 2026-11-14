@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/exercises/65c975bc-cb4d-429c-9109-1d13d867ef72'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQ0LjI0NDIyMyIsInVzZXJfaWQiOiJhZmVkZmRkMi1hMWNkLTRhZDUtYTA1My02ODE0ZTdmZWRkNTMifQ.o1KxvcsuDh6rIzWmTDbCvrmVgqjZkZNLzWyp2T6SrrE'\
+ -H 'content-length: 247'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Short magazine break would TV on.","maxScore":55,"minScore":26,"orderIndex":64,"description":"Dog much on suddenly win guy bit. World month series popular nearly walk civil but. Keep section century age drive.","estimatedTime":"2 weeks"}'

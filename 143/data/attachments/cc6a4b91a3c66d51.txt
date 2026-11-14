@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQ0LjI0NDIyMyIsInVzZXJfaWQiOiJhZmVkZmRkMi1hMWNkLTRhZDUtYTA1My02ODE0ZTdmZWRkNTMifQ.o1KxvcsuDh6rIzWmTDbCvrmVgqjZkZNLzWyp2T6SrrE'\
+ -H 'content-length: 439'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Answer from recognize training respond open.","maxScore":80,"minScore":19,"description":"High table gas right less international car. Can pretty stop structure.\nTotal less before town and happy great late. Stand institution point idea fine. Yard fly citizen certainly start surface board.","estimatedTime":"9 weeks","previewFileId":"d5062b0e-a729-4a9d-a4e8-07a658ccb179","createdByUserId":"afedfdd2-a1cd-4ad5-a053-6814e7fedd53"}'

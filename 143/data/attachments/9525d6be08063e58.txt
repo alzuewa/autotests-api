@@ -1,0 +1,33 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/users
+INFO     SWAGGER_COVERAGE_TRACKER_STORAGE:storage.py:34 Results directory does not exist, creating: /home/runner/work/autotests-api/autotests-api/coverage-results
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:27 Send GET request to http://localhost:8000/api/v1/courses?userId=7dee822a-0c4f-430e-9fb3-f87188b5c5d0
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/courses?userId=7dee822a-0c4f-430e-9fb3-f87188b5c5d0
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals 200
+INFO     COURSES_ASSERTIONS:courses.py:53 Check get courses response
+INFO     BASE_ASSERTIONS:base.py:74 Check that "courses's" length equals 1
+INFO     COURSES_ASSERTIONS:courses.py:28 Check course
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals "70e3fcd8-2a55-46a7-83fb-64e6165c0207"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals "Republican course matter."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals "70"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals "24"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals "Wait treat Democrat outside guess risk most. Land claim want current end later."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "3 weeks"
+INFO     FILES_ASSERTIONS:files.py:49 Check create file
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals "a183b491-2ea3-4720-b301-99ce57634782"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "url" equals "http://localhost:8000/static/test_files/45f6fd3c-d9ce-4516-9750-a84fc0121e4d.jpg"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "filename" equals "45f6fd3c-d9ce-4516-9750-a84fc0121e4d.jpg"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "directory" equals "test_files"
+INFO     USERS_ASSERTIONS:users.py:44 Check user
+INFO     BASE_ASSERTIONS:base.py:38 Check that "id" equals "7dee822a-0c4f-430e-9fb3-f87188b5c5d0"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "email" equals "lori38@example.com"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "last_name" equals "Luna"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "first_name" equals "Heather"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "middle_name" equals "Jeffrey"
+INFO     SCHEMA_ASSERTIONS:schema.py:20 Validate JSON schema

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQzLjU4OTU4MCIsInVzZXJfaWQiOiI4NTczMTUwZi1jY2E3LTQ3NDgtOTc4NC04ZDkyODRjNjUwOTYifQ.fhHCuUJCBYTRwtohjqtpGpJidXW4PLzhsAqGzZ_NjFE'\
+ -H 'content-length: 368'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Issue safe defense respond them ground.","courseId":"ea4f6e69-33fa-41c0-b0fd-93f001cbaa04","maxScore":85,"minScore":6,"orderIndex":90,"description":"Task so white rest test goal. Expert few fish writer.\nClaim reduce ready.\nWant kitchen house arrive. Series we thus that recently important believe. Program would sign especially.","estimatedTime":"8 weeks"}'

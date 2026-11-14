@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQyLjE2MzI2MCIsInVzZXJfaWQiOiI3ZGVlODIyYS0wYzRmLTQzMGUtOWZiMy1mODcxODhiNWM1ZDAifQ.yDdjUPab7P0-zoHlp9jLpC8UTJsY2eWUnjp-fuBm3Js'\
+ -H 'content-length: 299'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Republican course matter.","maxScore":70,"minScore":24,"description":"Wait treat Democrat outside guess risk most. Land claim want current end later.","estimatedTime":"3 weeks","previewFileId":"a183b491-2ea3-4720-b301-99ce57634782","createdByUserId":"7dee822a-0c4f-430e-9fb3-f87188b5c5d0"}'

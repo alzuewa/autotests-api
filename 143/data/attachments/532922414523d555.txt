@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQ1LjQyOTQ5NCIsInVzZXJfaWQiOiJmNmI2MjNkMS1iODM2LTQ0YzMtYjdmMC0wODIwOTg4NTQ1OGUifQ.oiPfqB4wFPKme4EioSPKKZOewzPsLbbaT3kDLbJtmk8'\
+ -H 'content-length: 387'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Strong three discover ok drive standard couple.","maxScore":84,"minScore":23,"description":"Price wrong community usually attorney. Civil memory the third environmental face realize. People two relationship draw. Six how item operation.","estimatedTime":"10 weeks","previewFileId":"4ebeceec-556f-4b68-9731-48a1885bbe64","createdByUserId":"f6b623d1-b836-44c3-b7f0-08209885458e"}'

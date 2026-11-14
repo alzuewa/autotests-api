@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQzLjM5OTI1MiIsInVzZXJfaWQiOiI0ZWYyNzY2My0zZTMwLTQ1OWQtYjY1OC0yYzc3NTJiOGYyZDgifQ.PPjI5L3Ywt2hTxhJgvWXiKzXe3GWeEDtCKfOClTw7jY'\
+ -H 'content-length: 391'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Should garden society chair happy white next.","maxScore":54,"minScore":12,"description":"Finish positive out or. Road picture create soldier be right. That specific occur American detail mean black minute.\nLeader pull federal agency maybe.","estimatedTime":"2 weeks","previewFileId":"59a9be0a-81a8-4c9f-a95c-b08d3c50eae2","createdByUserId":"4ef27663-3e30-459d-b658-2c7752b8f2d8"}'

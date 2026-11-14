@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQyLjc1NzkwOSIsInVzZXJfaWQiOiI1ZjhkNTNlMy01ODM5LTQ5ODktYmNlNC1mZGNiMjFiYWNiMTIifQ.0jOdT_-Ho5LtS8j8hXsRarlali0yknPWXkPCu9dy1Pk'\
+ -H 'content-length: 291'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Space cell rich bank president rock.","maxScore":67,"minScore":22,"description":"Staff ten different near sense. Ask machine very floor only.","estimatedTime":"9 weeks","previewFileId":"42aee2bc-c1b6-4f9d-8777-ae5846245e6c","createdByUserId":"5f8d53e3-5839-4989-bce4-fdcb21bacb12"}'

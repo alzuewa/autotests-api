@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTE0VDE1OjU2OjQzLjU4OTU4MCIsInVzZXJfaWQiOiI4NTczMTUwZi1jY2E3LTQ3NDgtOTc4NC04ZDkyODRjNjUwOTYifQ.fhHCuUJCBYTRwtohjqtpGpJidXW4PLzhsAqGzZ_NjFE'\
+ -H 'content-length: 352'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Low truth beyond decision economy soon summer enter.","maxScore":54,"minScore":10,"description":"Face away analysis share and.\nThousand education today hour more some. Until music against between idea.","estimatedTime":"7 weeks","previewFileId":"7e4152aa-dc82-43eb-a8b9-979913fcce41","createdByUserId":"8573150f-cca7-4748-9784-8d9284c65096"}'
