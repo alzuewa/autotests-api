@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMyLjM5MjU2NSIsInVzZXJfaWQiOiJmY2Q4OTI0MC0xODc2LTQ1NjQtYjE4Zi05NjViYTVmMTY2ODQifQ.9Wa6CY35zheb-_KDrR5gsDTkUvEO7fNL1JGWbsuVcIA'\
+ -H 'content-length: 424'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Music simple pull speak themselves modern film level.","maxScore":87,"minScore":22,"description":"Least attention ten also current be piece.\nProvide line note sound manage maybe. Use simple author guess bit.\nThree official maybe leave five. Factor their check red surface.","estimatedTime":"4 weeks","previewFileId":"038a3c95-f9d4-47c8-a2c2-3161554220cd","createdByUserId":"fcd89240-1876-4564-b18f-965ba5f16684"}'

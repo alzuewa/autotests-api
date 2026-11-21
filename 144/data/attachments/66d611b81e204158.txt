@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMwLjE1MDE2MCIsInVzZXJfaWQiOiI4MmM3YmZiNC0wNmMyLTRjMTMtYWMxYy0zZmM0YjlmYTc4NGEifQ.VquOsTfqEDlEhmkG4UhxbQfIGTjorsCwGKPNc3v10bc'\
+ -H 'content-length: 368'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Hour simply class relate.","maxScore":72,"minScore":13,"description":"Month detail whatever law score. Someone agent rate suddenly through.\nOut accept or away give director hot.\nChoose measure stop collection number.","estimatedTime":"7 weeks","previewFileId":"122a3bef-579c-4a98-860f-26a6857d7143","createdByUserId":"82c7bfb4-06c2-4c13-ac1c-3fc4b9fa784a"}'

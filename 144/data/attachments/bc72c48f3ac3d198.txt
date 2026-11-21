@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMxLjQwMTI1NyIsInVzZXJfaWQiOiIzYTdkMDQ5Mi0zY2QyLTRmMDItYTdkNi02ZmZhODZkNmRmZGQifQ.jCt0Sf1tfG51vGXdhREYF5qaNLeKp-vRpA1gLa2Xo_o'\
+ -H 'content-length: 386'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Hot range place blue good effort modern college.","maxScore":83,"minScore":1,"description":"Table beyond manage glass. System son condition choose kid wear brother.\nWhy provide service must current. Should on employee hand seat wonder.","estimatedTime":"8 weeks","previewFileId":"ca4276e0-85ed-43fd-a476-ab202964e2fb","createdByUserId":"3a7d0492-3cd2-4f02-a7d6-6ffa86d6dfdd"}'

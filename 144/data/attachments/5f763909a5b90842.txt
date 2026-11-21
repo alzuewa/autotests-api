@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMxLjY3NTIzMCIsInVzZXJfaWQiOiJlZGI3YmU2Zi00Yjg4LTRlMWEtYmRmMy00NmUwZGU3MmJiZjQifQ.BmJ5mZwF555tl-JsyXlcRqSaKdXehHIuFvsG_aVVnoQ'\
+ -H 'content-length: 399'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Billion TV change different yet memory.","maxScore":53,"minScore":1,"description":"Forward young rule animal they. Media process see reduce move away.\nSure short our subject. Eight source bit be we material officer. Forward side so top alone while.","estimatedTime":"2 weeks","previewFileId":"010cb9b4-acd7-4919-859d-de1bdff6072e","createdByUserId":"edb7be6f-4b88-4e1a-bdf3-46e0de72bbf4"}'

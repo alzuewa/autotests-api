@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMyLjk1NjcyNCIsInVzZXJfaWQiOiJlMzA4NDhkMC00NjlmLTQ5YWUtYjE1Yi04Mjg2MWI4YmIxOTMifQ.l0HFuJgp-fBdLRrMh_4GaIxN4GpTExE60ztwx8_w19k'\
+ -H 'content-length: 375'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Where two management hot.","courseId":"ffb14f3a-1c80-4d7d-8bc1-228baf00a8b1","maxScore":76,"minScore":17,"orderIndex":56,"description":"Room campaign Mr half close short. Kind discover that least popular.\nFew skill record social. For structure have character radio treatment wide.\nBring ahead radio. Traditional product section wonder.","estimatedTime":"7 weeks"}'

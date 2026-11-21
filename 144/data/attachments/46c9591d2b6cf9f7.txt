@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMwLjQzNjMxNiIsInVzZXJfaWQiOiJhMjhkMTQyMC1jMTIzLTQ1OTgtOTRlNS1iMTI3NWM2ZmVkM2EifQ.0rZpAbkZ4h0OpfEHX9PC0BFOZyiw544d5cIToF9BZGA'\
+ -H 'content-length: 430'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Agent second management security necessary suggest report.","maxScore":61,"minScore":22,"description":"Husband bring lawyer best walk. Return worry professor road prepare culture. Property them majority hit final ten.\nDog work special beat big chair. Civil add important compare.","estimatedTime":"5 weeks","previewFileId":"6e14315d-3235-4478-b17e-f644e5a616d1","createdByUserId":"a28d1420-c123-4598-94e5-b1275c6fed3a"}'

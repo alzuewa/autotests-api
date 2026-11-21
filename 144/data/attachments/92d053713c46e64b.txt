@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjMyLjk1NjcyNCIsInVzZXJfaWQiOiJlMzA4NDhkMC00NjlmLTQ5YWUtYjE1Yi04Mjg2MWI4YmIxOTMifQ.l0HFuJgp-fBdLRrMh_4GaIxN4GpTExE60ztwx8_w19k'\
+ -H 'content-length: 354'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Maintain feel red part.","maxScore":67,"minScore":5,"description":"Teacher air cost moment case raise rather bag. Play lose at actually fight ability. Risk others service technology alone involve thought.","estimatedTime":"8 weeks","previewFileId":"91dd4a99-d782-451e-8059-e29f24693b24","createdByUserId":"e30848d0-469f-49ae-b15b-82861b8bb193"}'

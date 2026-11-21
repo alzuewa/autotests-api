@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTIxVDE3OjAxOjI5LjE5MDEwOSIsInVzZXJfaWQiOiI3OGIzMDA0OS0yYjYxLTRlOGQtOWMwNy0xYjIxZGQ3ZDJmOGUifQ.j-ZnHEVthw26dXEkwPTPXLj01xLD5tkaG5O4_wQu0u0'\
+ -H 'content-length: 421'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Fire million decade quality change from.","maxScore":92,"minScore":1,"description":"Individual conference big build political if. Site life occur debate. Trade probably edge professional tonight can.\nImagine son class institution thus. Model offer despite case material.","estimatedTime":"4 weeks","previewFileId":"3ef853d1-efc6-442e-9a16-4931dbc1e31f","createdByUserId":"78b30049-2b61-4e8d-9c07-1b21dd7d2f8e"}'
