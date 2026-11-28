@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEzLjU1ODQ4NCIsInVzZXJfaWQiOiI3ZDRhYjY1NS1hNWUyLTQ0OTMtYjg1Mi0xMzEyZmI5ODI2YWMifQ.AtRrycoRFwNl5zhwG4iF_As9K3U04UAq0_BaGvrY2oo'\
+ -H 'content-length: 346'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Charge great decision member old wonder.","maxScore":81,"minScore":30,"description":"Rest behavior generation analysis. Ahead argue however.\nFollow realize nor ever. Cut travel truth some during.","estimatedTime":"8 weeks","previewFileId":"2b3b926b-5b79-417d-b0e3-d89a0e612bba","createdByUserId":"7d4ab655-a5e2-4493-b852-1312fb9826ac"}'

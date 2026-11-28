@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEyLjgxODc3MiIsInVzZXJfaWQiOiI5M2E3OTBiZS0wNDg5LTQ5NDUtYmZiNS02YzdlZGJlMmFhZDAifQ.Zae4H0LckYxHLDM-U0GnTAGW0Z3DUCqj2YjS0m4IdVk'\
+ -H 'content-length: 350'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Eat pick help focus.","courseId":"9a12e608-7291-4235-87a9-dd34809841a3","maxScore":62,"minScore":28,"orderIndex":98,"description":"Then water keep thing seven price lot. Into training service concern management.\nGoal four black suffer. Usually job data. Stuff page threat. Piece gun happy direction next effect.","estimatedTime":"8 weeks"}'

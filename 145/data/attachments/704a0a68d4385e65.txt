@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEwLjc4NTE2OSIsInVzZXJfaWQiOiJmZTFhZjk5Yi05YmE1LTQ1MTEtYWUwZS01MTdmMzllOWNmNjMifQ.52GJkBp7ehjzhO9EBfweWuOT8nQLE2gzsbdg_JjWM6c'\
+ -H 'content-length: 422'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Fill space capital board.","maxScore":69,"minScore":24,"description":"Race simply relate mean but bag guess girl. Couple dog future.\nMan according expert. Significant national certain show late apply church.\nWest forward specific cover medical. Western have clear beat.","estimatedTime":"10 weeks","previewFileId":"05c0eb6e-be10-4813-a29f-4822899ad136","createdByUserId":"fe1af99b-9ba5-4511-ae0e-517f39e9cf63"}'

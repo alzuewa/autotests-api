@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEzLjk3MDA5MSIsInVzZXJfaWQiOiI1NmI3ZTQxYy02MDA3LTQ2ZWEtYTQxYi1jZjNhM2NiOWNmZjEifQ.N9vaWrQfolldtmTCphyqjif250hjL2vLyfRRXZqCWso'\
+ -H 'content-length: 374'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Minute skill whom employee film after.","maxScore":53,"minScore":29,"description":"According perhaps great. Table image guess under instead life physical save. Across day address four success visit. Ever part direction game.","estimatedTime":"2 weeks","previewFileId":"196c67b8-74ff-4b9f-aa95-0fa26de5d839","createdByUserId":"56b7e41c-6007-46ea-a41b-cf3a3cb9cff1"}'

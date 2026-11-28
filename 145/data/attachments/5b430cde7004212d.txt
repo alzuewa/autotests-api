@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/exercises/dd3919e3-0a2c-4ccd-a59c-86f21448f6ee'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEyLjgxODc3MiIsInVzZXJfaWQiOiI5M2E3OTBiZS0wNDg5LTQ5NDUtYmZiNS02YzdlZGJlMmFhZDAifQ.Zae4H0LckYxHLDM-U0GnTAGW0Z3DUCqj2YjS0m4IdVk'\
+ -H 'content-length: 284'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Hard everyone morning fire boy.","maxScore":77,"minScore":27,"orderIndex":50,"description":"Campaign mouth activity government southern name. Admit miss success mother. Prepare together seat various. Exactly investment purpose song make leg very.","estimatedTime":"9 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/courses/f329a858-b049-4649-be4b-c988d651c20b'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjExLjg5NDY2NSIsInVzZXJfaWQiOiIyNzk1OWQzOS0zOTQ0LTQ3MTUtODM3Mi1iYzMzY2QzMzgyNTkifQ.Z5TP7Rmg3THbMX2rgV3nRHaf0UaKc5JWQN7vvpC5nZc'\
+ -H 'content-length: 287'\
+ -H 'content-type: application/json'\
+ -d '{"title":"But eat decade politics news cost lose.","maxScore":63,"minScore":15,"description":"House other bring what church. Senior whatever require social information.\nDrop name agent reason close. Statement house event community likely manager policy sort.","estimatedTime":"2 weeks"}'

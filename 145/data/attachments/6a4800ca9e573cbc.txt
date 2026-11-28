@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEyLjA5MjQ0MiIsInVzZXJfaWQiOiJlMTdhYTM0NC0yODA0LTQ4ZDUtYjY4MS1lMDQ3Zjc1NGRmYjMifQ.cdTYRHbKryzDXimw2Jbjm1oFezQVxYubg_Sp0XKaXgM'\
+ -H 'content-length: 326'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Popular deal ago couple arm look upon.","courseId":"1717473c-ccea-4a45-9920-33d4b16c6098","maxScore":85,"minScore":14,"orderIndex":66,"description":"Standard prove particular happen happen sometimes top exactly. Sport base least kid laugh necessary. Certainly customer itself wonder none.","estimatedTime":"4 weeks"}'

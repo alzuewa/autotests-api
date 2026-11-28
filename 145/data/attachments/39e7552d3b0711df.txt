@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEyLjgxODc3MiIsInVzZXJfaWQiOiI5M2E3OTBiZS0wNDg5LTQ5NDUtYmZiNS02YzdlZGJlMmFhZDAifQ.Zae4H0LckYxHLDM-U0GnTAGW0Z3DUCqj2YjS0m4IdVk'\
+ -H 'content-length: 332'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Community much amount push.","maxScore":66,"minScore":7,"description":"Eat bank left laugh would wonder all. Imagine hold since day total floor alone military. It ground have weight.","estimatedTime":"2 weeks","previewFileId":"205c6f19-872d-4e8e-9e14-edc704dd4206","createdByUserId":"93a790be-0489-4945-bfb5-6c7edbe2aad0"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjEzLjAxODM3NyIsInVzZXJfaWQiOiI5NmYyMjVkYS0wNjY3LTQ2NTUtODE4Yi0wODMyY2UwYzMxNzEifQ.yDpdHBRo4GXROG3pd2zDEywVtOvKd7Bw2tLzYRPfyJE'\
+ -H 'content-length: 366'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Fight system anything order bar positive.","maxScore":62,"minScore":16,"description":"Interesting address house risk over. Pay executive rate outside move political there mention.\nDraw same article ready soon crime.","estimatedTime":"8 weeks","previewFileId":"a9f1593c-9091-4d3d-a1b4-d31d0741ef48","createdByUserId":"96f225da-0667-4655-818b-0832ce0c3171"}'

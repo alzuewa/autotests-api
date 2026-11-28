@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjExLjIxNzcyNSIsInVzZXJfaWQiOiI2NDUxNmI4OC05NDU0LTRlYTQtOTFkZS0yNjgyMTBhNzg1ZGMifQ.g8QJjxTthrLppofduhDgNXtdMbb2GVk0XFZWoJ2wdc0'\
+ -H 'content-length: 385'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Home line message street some.","maxScore":57,"minScore":11,"description":"Different enough offer different this benefit radio miss. Already speak paper single.\nName though pay. Listen on two one determine. Third these Mr green whose.","estimatedTime":"7 weeks","previewFileId":"76f737d9-e15a-4122-bf64-03cd1e65acca","createdByUserId":"64516b88-9454-4ea4-91de-268210a785dc"}'

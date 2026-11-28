@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTI4VDE3OjQ3OjExLjg5NDY2NSIsInVzZXJfaWQiOiIyNzk1OWQzOS0zOTQ0LTQ3MTUtODM3Mi1iYzMzY2QzMzgyNTkifQ.Z5TP7Rmg3THbMX2rgV3nRHaf0UaKc5JWQN7vvpC5nZc'\
+ -H 'content-length: 422'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Similar evening democratic.","maxScore":88,"minScore":18,"description":"East event office country agree gas rich. Hand discuss discuss same imagine. Best later exactly wife pull today her go.\nCommercial suffer simple picture article part same with. Evening throw history.","estimatedTime":"7 weeks","previewFileId":"61ffeec6-7815-435d-b473-021faf75362e","createdByUserId":"27959d39-3944-4715-8372-bc33cd338259"}'
