@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjI0LjI4NjI1MCIsInVzZXJfaWQiOiJhYWY2ZmM5OC0zYTc0LTQ5NTMtYWExOC0wMzM2N2Y3OGU5NjYifQ.vA34CMLTAZFlUKoCG9R7fAkSua9vsV721fyM-CA1YzY'\
+ -H 'content-length: 323'\
+ -H 'content-type: application/json'\
+ -d '{"title":"She artist financial region.","maxScore":62,"minScore":20,"description":"Agree rise art wide. Process develop finish everything language without develop of. Edge late world.","estimatedTime":"7 weeks","previewFileId":"ace9e866-8ffe-4f6f-98d2-caa7e49af02e","createdByUserId":"aaf6fc98-3a74-4953-aa18-03367f78e966"}'

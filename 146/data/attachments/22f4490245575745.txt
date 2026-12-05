@@ -1,0 +1,8 @@
+curl -X 'GET'\
+ 'http://localhost:8000/api/v1/courses?userId=aae0e8a0-65b8-42f5-9c1f-082f2c75943c'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjIyLjQ2NjAxNCIsInVzZXJfaWQiOiJhYWUwZThhMC02NWI4LTQyZjUtOWMxZi0wODJmMmM3NTk0M2MifQ.gJfVpsFuhYI7fYkhfDHuJmTp_VeV_yxonf3TpbNvvyE'

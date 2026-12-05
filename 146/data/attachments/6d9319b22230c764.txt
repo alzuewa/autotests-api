@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/courses/55592bc7-5825-46dc-b7c3-5fe62406ba04'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjI0LjI4NjI1MCIsInVzZXJfaWQiOiJhYWY2ZmM5OC0zYTc0LTQ5NTMtYWExOC0wMzM2N2Y3OGU5NjYifQ.vA34CMLTAZFlUKoCG9R7fAkSua9vsV721fyM-CA1YzY'\
+ -H 'content-length: 301'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Less oil every federal single term wonder.","maxScore":98,"minScore":11,"description":"Do yourself pretty if street officer. Thank take seem your rest agent central.\nMrs time stop. Everybody door hold I piece age letter opportunity. Reflect across total present.","estimatedTime":"5 weeks"}'

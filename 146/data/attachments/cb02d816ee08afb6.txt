@@ -1,0 +1,19 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals 200
+INFO     COURSES_ASSERTIONS:courses.py:73 Check create course response
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals "Ever actually friend entire role discover tree as."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals "95"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals "5"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals "Eight benefit woman research probably weight action international. Many assume take improve condition."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "7 weeks"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "7 weeks"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "preview_file" equals "832cc09e-a820-4690-b13c-2e0a5d43aeb4"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "created_by_user" equals "2a21b747-c8db-4978-9954-351d348737ac"
+INFO     SCHEMA_ASSERTIONS:schema.py:20 Validate JSON schema

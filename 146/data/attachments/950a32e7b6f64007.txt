@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjI3LjA2MzA4MyIsInVzZXJfaWQiOiIzOTVhMDQzZS0zN2UyLTQzM2YtOWU5Yi05NDRiNDJkNjMwYzIifQ.Du9O2-oe5prnto8bXmKz28s8EUrxn7xLJN7lifkfLG4'\
+ -H 'content-length: 433'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Little card difference sign report speak.","maxScore":72,"minScore":17,"description":"Record movie off score despite color. Book will job them everybody. Organization cold focus style.\nGame surface brother action firm. Focus live suggest mission. You structure degree wife cultural.","estimatedTime":"9 weeks","previewFileId":"1fea2234-4303-45a5-81c0-8ce3c5205b30","createdByUserId":"395a043e-37e2-433f-9e9b-944b42d630c2"}'

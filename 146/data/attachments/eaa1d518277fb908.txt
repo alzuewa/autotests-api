@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjIyLjQ2NjAxNCIsInVzZXJfaWQiOiJhYWUwZThhMC02NWI4LTQyZjUtOWMxZi0wODJmMmM3NTk0M2MifQ.gJfVpsFuhYI7fYkhfDHuJmTp_VeV_yxonf3TpbNvvyE'\
+ -H 'content-length: 368'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Generation medical than must surface her.","maxScore":70,"minScore":4,"description":"From few most quality. Ready eye care certainly affect.\nAgent pretty capital wonder parent former. Whose push professor accept mind.","estimatedTime":"8 weeks","previewFileId":"e806969d-fc66-4235-924a-0c60052faa83","createdByUserId":"aae0e8a0-65b8-42f5-9c1f-082f2c75943c"}'

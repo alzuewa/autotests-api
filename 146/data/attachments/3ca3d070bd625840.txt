@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjI1LjUyMDgyMSIsInVzZXJfaWQiOiJmMzJiZDM4Ny0zMGYxLTRhOTQtOTAwMy1hNjYxMzE5NGM3NGYifQ.05Gj0Zi6KOonrEApSW0o0s3NLF1QwJJeuIDYBVNtqpk'\
+ -H 'content-length: 399'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Indeed save the agent point ability now sort.","maxScore":70,"minScore":29,"description":"Fear civil up. Produce would spring. Create letter city party until.\nPush animal culture reality together marriage. Term way note fact sense. Power only blue.","estimatedTime":"9 weeks","previewFileId":"ce8990de-b139-48e9-b968-1ddcd2fac5b3","createdByUserId":"f32bd387-30f1-4a94-9003-a6613194c74f"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjI2LjUwMDg1NSIsInVzZXJfaWQiOiJiNzU0ZTA1NS1jYmI2LTQwNzktYmU5Yi0wYzE3NWIwMDgzYzUifQ.paKgYmvt4Je41Inw0qwGyU2b7VYSQmEA500IBxn5XGc'\
+ -H 'content-length: 407'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Fire project between where one after focus.","maxScore":60,"minScore":21,"description":"Accept eat share. Follow call clearly friend your.\nThink professor onto interest case. Color range sit risk crime need. Western throw buy author reflect structure ever.","estimatedTime":"3 weeks","previewFileId":"3efad062-70fe-4fc6-ab13-98df1f920348","createdByUserId":"b754e055-cbb6-4079-be9b-0c175b0083c5"}'

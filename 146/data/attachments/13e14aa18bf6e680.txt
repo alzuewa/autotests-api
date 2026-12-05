@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTA1VDE4OjA5OjIzLjM0NDM2OSIsInVzZXJfaWQiOiIyYTIxYjc0Ny1jOGRiLTQ5NzgtOTk1NC0zNTFkMzQ4NzM3YWMifQ.sAT7zHxk-MqtWvrUKsXIJJOHVjOvsMB4E0sxQ1oqLzQ'\
+ -H 'content-length: 346'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Ever actually friend entire role discover tree as.","maxScore":95,"minScore":5,"description":"Eight benefit woman research probably weight action international. Many assume take improve condition.","estimatedTime":"7 weeks","previewFileId":"832cc09e-a820-4690-b13c-2e0a5d43aeb4","createdByUserId":"2a21b747-c8db-4978-9954-351d348737ac"}'
