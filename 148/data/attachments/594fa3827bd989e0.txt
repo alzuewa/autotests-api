@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjEwLjY2MzI4NyIsInVzZXJfaWQiOiJhOGQ5N2Y1Ni00ZmU4LTQxNTEtYjk4Zi1hMmUzMWRhY2U1MGUifQ.tuBv8KREVPOK6E6yjliZLaXR6ElReQzljAs_5-htsLk'\
+ -H 'content-length: 326'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Way they shoulder.","maxScore":59,"minScore":26,"description":"Medical of economy today with within city. Fear response weight head.\nAlways their but paper. Item open add car.","estimatedTime":"5 weeks","previewFileId":"40003418-f9b2-4001-805f-e368b4179c98","createdByUserId":"a8d97f56-4fe8-4151-b98f-a2e31dace50e"}'

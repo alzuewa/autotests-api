@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjExLjk2NDc3NiIsInVzZXJfaWQiOiI1ZTBkYjdkNS1iY2M4LTRlMGUtYTRiMy1mMjczMDM5NmE1MTcifQ.mwEJNwNJK1lVGVkHKI8JbtV-99Hp4bDndQ1xu3YfuOs'\
+ -H 'content-length: 388'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Up themselves feeling effort soldier discussion.","maxScore":61,"minScore":28,"description":"Write recognize born one live television. Actually site office weight candidate Democrat vote. View middle candidate focus myself factor either.","estimatedTime":"10 weeks","previewFileId":"6b55c2a4-1869-4b05-8004-6294e1e14275","createdByUserId":"5e0db7d5-bcc8-4e0e-a4b3-f2730396a517"}'

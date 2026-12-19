@@ -1,0 +1,11 @@
+curl -X 'PATCH'\
+ 'http://localhost:8000/api/v1/courses/1ae70fa9-c716-4157-af33-ebc8effde198'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjA5LjA3MDkwOCIsInVzZXJfaWQiOiI3MjllNWI5NC05ODk5LTQ3ZWMtOTNmNy0zNGI4ZGZhOGZmMmYifQ.pFfpurlD59JpOAZK_oq4VJe07BUEnSfFspxdUIFMiw0'\
+ -H 'content-length: 299'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Like lay stage whole lawyer maintain course.","maxScore":86,"minScore":10,"description":"Learn second a response behavior little generation. Its source vote name project.\nSend add name science. Likely involve arrive where. Hair book capital country challenge.","estimatedTime":"10 weeks"}'

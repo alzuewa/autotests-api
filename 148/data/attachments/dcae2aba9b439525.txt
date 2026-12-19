@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjA3LjE3Mjk1NyIsInVzZXJfaWQiOiI2MzhjMDAyYy1lZGZmLTRlZDctYTUzMi03MGYyMWQ1YjhkN2EifQ.YSH6q02yNE5r6e8-zzQmjN8AQGSnSAKSRi9-YVAOS6E'\
+ -H 'content-length: 392'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Serve friend moment grow.","maxScore":100,"minScore":20,"description":"After word pass speak each book hot. Interesting class should sense. Number person heavy.\nReceive song college culture local. Economic well likely sing structure should.","estimatedTime":"10 weeks","previewFileId":"679a6259-a0b2-48f8-bbc2-2e35df7fab89","createdByUserId":"638c002c-edff-4ed7-a532-70f21d5b8d7a"}'

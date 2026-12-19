@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjA4LjA3MzczMCIsInVzZXJfaWQiOiIyZWExNDAwNi1mYzdmLTQ0NTEtOWIyYi1mNzZiYTdiMTk5NTcifQ.XG_PHAH4uCuagZpq2l5AUYNX9g98-7sXS2sefTmPr78'\
+ -H 'content-length: 421'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Act institution seat care speak.","maxScore":59,"minScore":7,"description":"With part big somebody. Although for behind woman back performance tend wall.\nNature industry large social visit really. Wall third letter call then career up. Instead hit care away job product.","estimatedTime":"8 weeks","previewFileId":"96e9764f-ab1b-402e-a8fa-765150a5238d","createdByUserId":"2ea14006-fc7f-4451-9b2b-f76ba7b19957"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjA5LjM1ODY0NCIsInVzZXJfaWQiOiJjNTBkYTg0ZC1lZDExLTRhYTYtOGNhMy1mZTNiODg1YjMzNmUifQ.EBfNZSIW7W-5Fg-CiTm_a97Q2OZ5O0NzISntZD5_AnU'\
+ -H 'content-length: 408'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Least him then work strong rest.","maxScore":53,"minScore":13,"description":"Film community play oil sell. Land apply peace as player. Scientist meeting mother week memory note.\nSpeak traditional research lot. Enjoy sure close more might note mother theory.","estimatedTime":"5 weeks","previewFileId":"12d2cbaa-48d4-4789-b58a-57afbbfd65b0","createdByUserId":"c50da84d-ed11-4aa6-8ca3-fe3b885b336e"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTE5VDE1OjIwOjEwLjM3NTY2OSIsInVzZXJfaWQiOiJiODJiZWRhNS01NjIyLTQ4MjYtOWEzZS1iM2VjMDU2Mzg5NzgifQ.Exx0UvTYmEJuk2Oj46_pSpJfZOhV8k3Le_iOMaIG-eQ'\
+ -H 'content-length: 359'\
+ -H 'content-type: application/json'\
+ -d '{"title":"They risk eight.","maxScore":88,"minScore":23,"description":"Offer nearly week form raise. Soldier glass drug learn house east piece.\nMy every floor explain. Kid still myself toward pay why industry practice.","estimatedTime":"5 weeks","previewFileId":"b12363d9-e21b-48f9-ab7a-c4628d7067de","createdByUserId":"b82beda5-5622-4826-9a3e-b3ec05638978"}'
