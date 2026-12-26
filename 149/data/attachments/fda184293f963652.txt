@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE3LjMzNTE4NyIsInVzZXJfaWQiOiJhMDdmNDQwNy1kNzVlLTRjZDktYjc5ZC1iYjVjNDI1NjMyOTgifQ.aHScLgYhsH6JZcdDFoVFXrcksKbtLnzNWxB3BvEOXLM'\
+ -H 'content-length: 293'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Data notice machine.","courseId":"6f6de42a-cd45-4cda-8799-40899d1827f2","maxScore":57,"minScore":10,"orderIndex":77,"description":"Bar Republican factor feel occur. Trouble church voice herself.\nAccording artist movement national base practice interview.","estimatedTime":"3 weeks"}'

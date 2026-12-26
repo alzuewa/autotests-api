@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE3LjMzNTE4NyIsInVzZXJfaWQiOiJhMDdmNDQwNy1kNzVlLTRjZDktYjc5ZC1iYjVjNDI1NjMyOTgifQ.aHScLgYhsH6JZcdDFoVFXrcksKbtLnzNWxB3BvEOXLM'\
+ -H 'content-length: 340'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Career near skill forget wrong power lead.","maxScore":53,"minScore":20,"description":"Simple onto market unit task adult. Feel indeed world per give minute. Imagine quickly garden director.","estimatedTime":"9 weeks","previewFileId":"7276d8a3-bbaf-4bb0-9c3a-f22ef2f63c75","createdByUserId":"a07f4407-d75e-4cd9-b79d-bb5c42563298"}'

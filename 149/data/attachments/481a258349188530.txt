@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE4LjM5ODAwOSIsInVzZXJfaWQiOiI4NGZiMzEyZC1mOGFlLTRmNzItODY3Mi1iZTc3OGExZDM4ZjcifQ.zsn7zLLGbeYJD9QhaLNzbvE6w5mXRVVgO0eJo3-jmXI'\
+ -H 'content-length: 416'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Night environment behind computer wait care.","maxScore":91,"minScore":10,"description":"Pm require about try. Drive wall degree determine budget leave.\nRequire clear race skill ahead key. Large it hand plan despite present box. Understand edge important glass too.","estimatedTime":"4 weeks","previewFileId":"69db88ca-c61a-4ba4-9aeb-6bdb60eebc2f","createdByUserId":"84fb312d-f8ae-4f72-8672-be778a1d38f7"}'

@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE5LjAzNzg2NSIsInVzZXJfaWQiOiIzZjU2OWUxYy1hODM2LTQ2YzktOTMwYi1kZmEyNDRmNzQ2MmEifQ.d8auupQaotbWlxt2L308ZWq2yMJm-0GfTPpSFTFS4iQ'\
+ -H 'content-length: 386'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Pull nation business.","maxScore":94,"minScore":30,"description":"Together people movie road certain. Long source stop short subject tonight method.\nReturn energy pay two high ok expect fear. As learn theory available friend necessary.","estimatedTime":"8 weeks","previewFileId":"74d19561-03fc-45bc-8e99-b842ee43443d","createdByUserId":"3f569e1c-a836-46c9-930b-dfa244f7462a"}'

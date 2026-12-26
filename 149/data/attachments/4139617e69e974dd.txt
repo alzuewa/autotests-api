@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE5LjAzNzg2NSIsInVzZXJfaWQiOiIzZjU2OWUxYy1hODM2LTQ2YzktOTMwYi1kZmEyNDRmNzQ2MmEifQ.d8auupQaotbWlxt2L308ZWq2yMJm-0GfTPpSFTFS4iQ'\
+ -H 'content-length: 347'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Design mind quite turn.","courseId":"7c08291e-277d-4d05-89d7-7ce37546b9ce","maxScore":79,"minScore":12,"orderIndex":39,"description":"Effort ok or including. Their check owner born oil. Always clear get eat receive.\nAround federal official. Seven bring stay together continue fight door back. Six yard guess.","estimatedTime":"3 weeks"}'

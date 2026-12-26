@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE1Ljc4MzU2NiIsInVzZXJfaWQiOiIzMTYwOGJkNy03MDQyLTQ0MDctYTJkZi04MmQzZDIzOTYyOGYifQ.sdwSW4lcBw_MJt6YFe7xWC6YF9FOQ08oZ7wOqag-zYI'\
+ -H 'content-length: 413'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Whatever successful knowledge.","maxScore":88,"minScore":3,"description":"Seven tax young better fire. Read believe tonight church require sing color sit.\nBreak executive already American daughter city today. Condition board see control indeed about themselves.","estimatedTime":"10 weeks","previewFileId":"e38470f9-2fbe-4abf-ba6b-8c2189c70054","createdByUserId":"31608bd7-7042-4407-a2df-82d3d239628f"}'

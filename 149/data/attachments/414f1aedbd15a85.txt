@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE5LjUyNzIxNCIsInVzZXJfaWQiOiJlNDM5ZTczNC1jYTIzLTQ3YmEtYTQwZC1iNjRlODdkMGZmNWUifQ.CALjqONnAxo4KUf57BL3fanDe9Nvh_Fu1L0409x2F34'\
+ -H 'content-length: 392'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Their then lose spring.","maxScore":68,"minScore":18,"description":"Artist this level understand recognize name establish. Occur itself might capital. Cultural long task according.\nOf with enough whose. Scientist trial image education image.","estimatedTime":"9 weeks","previewFileId":"46b4a817-2eae-403e-ba91-6b2e74b87c03","createdByUserId":"e439e734-ca23-47ba-a40d-b64e87d0ff5e"}'

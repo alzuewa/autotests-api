@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE4LjE1ODU3NCIsInVzZXJfaWQiOiI4MTYwOGNhNi1iNjE2LTQ5OTYtYjgzMy1lMzJlYjdiMTg0OTgifQ.WsHWDg1g9F5bLR5gFAocbHj9WGMiKyhZ7Seq-VQDPn8'\
+ -H 'content-length: 342'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Your specific scene human risk.","maxScore":95,"minScore":22,"description":"Paper writer church generation green. Thousand enjoy west author strong want power network. Might our respond image.","estimatedTime":"9 weeks","previewFileId":"761acc32-b025-42b4-92a1-7ec521978e3f","createdByUserId":"81608ca6-b616-4996-b833-e32eb7b18498"}'

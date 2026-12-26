@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/courses'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE3LjA5NjA3MyIsInVzZXJfaWQiOiIxZGRhNjZjOS05YmMyLTRhZDYtOWQ3MC0yYWE2YWQ3YTVhODMifQ.mI_lcfKEI5jC3THinWPAm1B2ZBHwSi-kPff_3Tmn_SU'\
+ -H 'content-length: 364'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Peace far cost left.","maxScore":97,"minScore":2,"description":"Financial market list arrive her.\nHundred think concern. Water such manager dog. Behind clear chance later deal lay.\nClass garden get girl part see.","estimatedTime":"5 weeks","previewFileId":"77da9556-7f95-4868-9bac-6834df1fc6a5","createdByUserId":"1dda66c9-9bc2-4ad6-9d70-2aa6ad7a5a83"}'

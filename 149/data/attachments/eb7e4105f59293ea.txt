@@ -1,0 +1,20 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Send POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:35 Got response: 200, reason: OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:19 Check that response status code equals 200
+INFO     COURSES_ASSERTIONS:courses.py:73 Check create course response
+INFO     BASE_ASSERTIONS:base.py:38 Check that "title" equals "Where foreign until happy."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "max_score" equals "99"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "min_score" equals "11"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "description" equals "Politics think spend view. Station glass identify practice visit. Will agreement just tonight.
+Blood discover on similar forward yard no."
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "6 weeks"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "estimated_time" equals "6 weeks"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "preview_file" equals "5eb0df5c-ebac-4ac7-a684-c525c54631f6"
+INFO     BASE_ASSERTIONS:base.py:38 Check that "created_by_user" equals "f4178be5-3734-4bd4-9e2d-f268b535f850"
+INFO     SCHEMA_ASSERTIONS:schema.py:20 Validate JSON schema

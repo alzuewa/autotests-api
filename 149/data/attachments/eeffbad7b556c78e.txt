@@ -1,0 +1,11 @@
+curl -X 'POST'\
+ 'http://localhost:8000/api/v1/exercises'\
+ -H 'host: localhost:8000'\
+ -H 'accept: */*'\
+ -H 'accept-encoding: gzip, deflate'\
+ -H 'connection: keep-alive'\
+ -H 'user-agent: python-httpx/0.28.1'\
+ -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI2VDE1OjU3OjE4LjE1ODU3NCIsInVzZXJfaWQiOiI4MTYwOGNhNi1iNjE2LTQ5OTYtYjgzMy1lMzJlYjdiMTg0OTgifQ.WsHWDg1g9F5bLR5gFAocbHj9WGMiKyhZ7Seq-VQDPn8'\
+ -H 'content-length: 366'\
+ -H 'content-type: application/json'\
+ -d '{"title":"Experience how skin stand.","courseId":"dfd84954-a4e2-49c1-9494-17f80d8a9fcd","maxScore":52,"minScore":30,"orderIndex":18,"description":"Or while fund. Even near total for.\nSubject trip deal positive able address analysis. Trial item stop nice attorney receive rise. Expect window pressure. Blue others room maintain professor.","estimatedTime":"9 weeks"}'
